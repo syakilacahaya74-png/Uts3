@@ -1,0 +1,1 @@
+def bulatkan (bilangan, jumlah_digit): return round(bilangan, jumlah_digit)
